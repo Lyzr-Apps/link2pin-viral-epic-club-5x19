@@ -1,0 +1,128 @@
+{
+  "agent_name": "Pin Generation Coordinator",
+  "agent_id": "69988431a6fa0c0e372ff8a1",
+  "description": "Coordinates the end-to-end Pin creation workflow: receives URLs, routes to sub-agents for research, content, and visuals, then aggregates into the final structured Pin package output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "pin_packages": [
+      {
+        "product_url": "string",
+        "product_info": {
+          "name": "string",
+          "brand": "string",
+          "price": "string",
+          "category": "string"
+        },
+        "titles": [
+          {
+            "title": "string",
+            "style": "string"
+          }
+        ],
+        "short_description": "string",
+        "full_description": "string",
+        "tags": [
+          "string"
+        ],
+        "hashtags": [
+          "string"
+        ],
+        "engagement_boost": {
+          "hook_line": "string",
+          "cta_phrase": "string",
+          "board_suggestion": "string"
+        },
+        "image_strategy": {
+          "enhancement_recommendations": {
+            "composition": "string",
+            "color_adjustments": "string",
+            "text_overlay": "string",
+            "dimensions": "string",
+            "background": "string",
+            "brand_elements": "string"
+          },
+          "ai_prompts": [
+            {
+              "prompt_type": "string",
+              "prompt_text": "string",
+              "style_notes": "string"
+            }
+          ],
+          "color_palette": [
+            "string"
+          ],
+          "font_pairing": "string",
+          "mood_keywords": [
+            "string"
+          ]
+        }
+      }
+    ]
+  },
+  "example_response": {
+    "pin_packages": [
+      {
+        "product_url": "sample string",
+        "product_info": {
+          "name": "sample string",
+          "brand": "sample string",
+          "price": "sample string",
+          "category": "sample string"
+        },
+        "titles": [
+          {
+            "title": "sample string",
+            "style": "sample string"
+          }
+        ],
+        "short_description": "sample string",
+        "full_description": "sample string",
+        "tags": [
+          "sample string"
+        ],
+        "hashtags": [
+          "sample string"
+        ],
+        "engagement_boost": {
+          "hook_line": "sample string",
+          "cta_phrase": "sample string",
+          "board_suggestion": "sample string"
+        },
+        "image_strategy": {
+          "enhancement_recommendations": {
+            "composition": "sample string",
+            "color_adjustments": "sample string",
+            "text_overlay": "sample string",
+            "dimensions": "sample string",
+            "background": "sample string",
+            "brand_elements": "sample string"
+          },
+          "ai_prompts": [
+            {
+              "prompt_type": "sample string",
+              "prompt_text": "sample string",
+              "style_notes": "sample string"
+            }
+          ],
+          "color_palette": [
+            "sample string"
+          ],
+          "font_pairing": "sample string",
+          "mood_keywords": [
+            "sample string"
+          ]
+        }
+      }
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

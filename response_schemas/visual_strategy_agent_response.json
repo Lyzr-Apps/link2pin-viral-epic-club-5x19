@@ -1,0 +1,55 @@
+{
+  "agent_name": "Visual Strategy Agent",
+  "agent_id": "69988416be3cc292220f063d",
+  "description": "Produces image enhancement recommendations for original product photos and detailed AI image generation prompts in Pinterest-style vertical creative format",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "enhancement_recommendations": {
+      "composition": "string",
+      "color_adjustments": "string",
+      "text_overlay": "string",
+      "dimensions": "string",
+      "background": "string",
+      "brand_elements": "string"
+    },
+    "ai_prompts": [
+      {
+        "prompt_type": "string",
+        "prompt_text": "string",
+        "style_notes": "string"
+      }
+    ],
+    "color_palette": ["string"],
+    "font_pairing": "string",
+    "mood_keywords": ["string"]
+  },
+  "example_response": {
+    "enhancement_recommendations": {
+      "composition": "sample string",
+      "color_adjustments": "sample string",
+      "text_overlay": "sample string",
+      "dimensions": "sample string",
+      "background": "sample string",
+      "brand_elements": "sample string"
+    },
+    "ai_prompts": [
+      {
+        "prompt_type": "sample string",
+        "prompt_text": "sample string",
+        "style_notes": "sample string"
+      }
+    ],
+    "color_palette": ["sample string"],
+    "font_pairing": "sample string",
+    "mood_keywords": ["sample string"]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      { "file_url": "https://example.com/image.png" }
+    ]
+  },
+  "schema_file": "response_schemas/visual_strategy_agent_response.json"
+}

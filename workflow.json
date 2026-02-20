@@ -1,0 +1,80 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Product URLs",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "manager_agent",
+        "type": "Agent",
+        "label": "Pin Generation Coordinator",
+        "nodeCategory": "agent",
+        "agent_id": "69988431a6fa0c0e372ff8a1",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "temperature": 0.3,
+        "top_p": 1,
+        "is_manager": true,
+        "managed_agents": [
+          "69988415cbf2112bbf4689f6",
+          "69988416044581b388fa2c76",
+          "69988416be3cc292220f063d"
+        ]
+      },
+      {
+        "id": "research_agent",
+        "type": "Agent",
+        "label": "Product Research Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69988415cbf2112bbf4689f6",
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "temperature": 0.2,
+        "top_p": 1,
+        "is_sub_agent": true
+      },
+      {
+        "id": "content_agent",
+        "type": "Agent",
+        "label": "Content Engine Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69988416044581b388fa2c76",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "temperature": 0.65,
+        "top_p": 0.95,
+        "is_sub_agent": true
+      },
+      {
+        "id": "visual_agent",
+        "type": "Agent",
+        "label": "Visual Strategy Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69988416be3cc292220f063d",
+        "provider": "google",
+        "model": "gemini-2.5-pro",
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "is_sub_agent": true
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Pin Package Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      { "source": "input_node", "target": "manager_agent" },
+      { "source": "manager_agent", "target": "research_agent" },
+      { "source": "manager_agent", "target": "content_agent" },
+      { "source": "manager_agent", "target": "visual_agent" },
+      { "source": "research_agent", "target": "output_node" },
+      { "source": "content_agent", "target": "output_node" },
+      { "source": "visual_agent", "target": "output_node" }
+    ]
+  }
+}

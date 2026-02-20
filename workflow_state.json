@@ -1,0 +1,54 @@
+{
+  "app_name": "Link2Pin",
+  "created_at": "2026-02-20",
+  "agents": {
+    "manager": {
+      "name": "Pin Generation Coordinator",
+      "agent_id": "69988431a6fa0c0e372ff8a1",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "role": "Pinterest Pin Generation Workflow Manager",
+      "is_manager": true,
+      "managed_agents": [
+        "69988415cbf2112bbf4689f6",
+        "69988416044581b388fa2c76",
+        "69988416be3cc292220f063d"
+      ]
+    },
+    "sub_agents": [
+      {
+        "name": "Product Research Agent",
+        "agent_id": "69988415cbf2112bbf4689f6",
+        "provider": "perplexity",
+        "model": "sonar-pro",
+        "role": "Product Data Research Specialist",
+        "response_schema_file": "response_schemas/product_research_agent_response.json"
+      },
+      {
+        "name": "Content Engine Agent",
+        "agent_id": "69988416044581b388fa2c76",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "role": "Pinterest Content Copywriting Expert",
+        "response_schema_file": "response_schemas/content_engine_agent_response.json"
+      },
+      {
+        "name": "Visual Strategy Agent",
+        "agent_id": "69988416be3cc292220f063d",
+        "provider": "google",
+        "model": "gemini-2.5-pro",
+        "role": "Visual Content Strategist for Pinterest",
+        "response_schema_file": "response_schemas/visual_strategy_agent_response.json"
+      }
+    ]
+  },
+  "response_schemas": {
+    "manager": "response_schemas/pin_generation_coordinator_response.json",
+    "sub_agents": [
+      "response_schemas/product_research_agent_response.json",
+      "response_schemas/content_engine_agent_response.json",
+      "response_schemas/visual_strategy_agent_response.json"
+    ]
+  },
+  "primary_agent_id": "69988431a6fa0c0e372ff8a1"
+}

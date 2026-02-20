@@ -1,0 +1,39 @@
+{
+  "agent_name": "Content Engine Agent",
+  "agent_id": "69988416044581b388fa2c76",
+  "description": "Generates 3 viral title options, short and full descriptions with hook-problem-solution-CTA structure, 8-15 smart tags, 3-5 intent-driven hashtags, and engagement boost elements per product",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "titles": [{ "title": "string", "style": "string" }],
+    "short_description": "string",
+    "full_description": "string",
+    "tags": ["string"],
+    "hashtags": ["string"],
+    "engagement_boost": {
+      "hook_line": "string",
+      "cta_phrase": "string",
+      "board_suggestion": "string"
+    }
+  },
+  "example_response": {
+    "titles": [{ "title": "sample string", "style": "sample string" }],
+    "short_description": "sample string",
+    "full_description": "sample string",
+    "tags": ["sample string"],
+    "hashtags": ["sample string"],
+    "engagement_boost": {
+      "hook_line": "sample string",
+      "cta_phrase": "sample string",
+      "board_suggestion": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      { "file_url": "https://example.com/image.png" }
+    ]
+  },
+  "schema_file": "response_schemas/content_engine_agent_response.json"
+}

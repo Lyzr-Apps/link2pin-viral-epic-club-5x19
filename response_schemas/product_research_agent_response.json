@@ -1,0 +1,41 @@
+{
+  "agent_name": "Product Research Agent",
+  "agent_id": "69988415cbf2112bbf4689f6",
+  "description": "Scrapes and extracts key product data from URLs \u2014 name, description, features, price, images, category, brand, benefits, and target audience using Perplexity web search",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "product_name": "string",
+    "brand": "string",
+    "price": "string",
+    "category": "string",
+    "description": "string",
+    "key_features": ["string"],
+    "benefits": ["string"],
+    "target_audience": "string",
+    "image_urls": ["string"],
+    "unique_selling_points": ["string"],
+    "competitor_context": "string"
+  },
+  "example_response": {
+    "product_name": "sample string",
+    "brand": "sample string",
+    "price": "sample string",
+    "category": "sample string",
+    "description": "sample string",
+    "key_features": ["sample string"],
+    "benefits": ["sample string"],
+    "target_audience": "sample string",
+    "image_urls": ["sample string"],
+    "unique_selling_points": ["sample string"],
+    "competitor_context": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      { "file_url": "https://example.com/image.png" }
+    ]
+  },
+  "schema_file": "response_schemas/product_research_agent_response.json"
+}
